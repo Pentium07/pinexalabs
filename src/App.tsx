@@ -72,7 +72,7 @@ const App = () => {
               animate={{ y: 0, opacity: 1 }}
               exit={{ y: 20, opacity: 0 }}
               onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-              className="fixed bottom-8 right-8 z-50 bg-neutral-black text-white p-4 rounded-full shadow-2xl hover:bg-neutral-dark border border-neutral-800 transition-all"
+              className="fixed bottom-8 right-8 z-50 bg-neutral-black text-white p-4 rounded-full shadow-2xl hover:bg-neutral-dark border border-neutral-800 transition-all flex items-center justify-center"
             >
               <ArrowUp size={24} />
             </motion.button>

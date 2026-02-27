@@ -17,12 +17,12 @@ const Hero = () => {
         <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-transparent to-transparent opacity-80" />
       </div>
 
-      <div className="container mx-auto px-6 md:px-12 relative z-10">
+      <div className="w-[90%] md:container mx-auto px-0 md:px-12 relative z-10">
         <div className="max-w-4xl mx-auto lg:mx-0 flex flex-col items-center lg:items-start text-center lg:text-left">
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-5xl lg:text-7xl font-black text-white leading-[1.15] mb-6 tracking-tight"
+            className="text-3xl md:text-5xl lg:text-7xl font-black text-white leading-[1.15] mb-6 tracking-tight"
           >
             We Build Websites That <br className="hidden lg:block"/>
             <span className="text-primary-green">Grow Your Business.</span>
@@ -32,7 +32,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="text-lg md:text-xl text-white/70 mb-10 max-w-2xl leading-relaxed font-medium"
+            className="text-sm md:text-xl text-white/70 mb-10 max-w-2xl leading-relaxed font-medium"
           >
             Get a professional website that helps your business, school, or organization reach more people, sell more, and work smarter. Fast, easy, and made for Nigerians.
           </motion.p>

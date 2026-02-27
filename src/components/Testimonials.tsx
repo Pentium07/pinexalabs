@@ -59,7 +59,7 @@ const Testimonials = () => {
 
   return (
     <section className="section-padding bg-gray-50 overflow-hidden relative">
-      <div className="container mx-auto px-6">
+      <div className="w-[90%] md:container mx-auto px-0 md:px-12">
         <div className="text-center mb-12 lg:mb-20 max-w-2xl mx-auto">
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}
@@ -94,7 +94,7 @@ const Testimonials = () => {
                 ))}
               </div>
 
-              <p className="text-xl md:text-3xl italic text-neutral-black/80 mb-8 md:mb-12 leading-relaxed font-medium">
+              <p className="text-sm md:text-3xl italic text-neutral-black/80 mb-8 md:mb-12 leading-relaxed font-medium">
                 "{testimonials[index].quote}"
               </p>
 

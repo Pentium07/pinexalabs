@@ -66,7 +66,7 @@ const Navbar = () => {
         ? 'bg-white h-20 shadow-lg border-b border-black/5' 
         : 'bg-transparent h-24'
     }`}>
-      <div className="container mx-auto px-6 md:px-12 flex justify-between items-center h-full relative">
+      <div className="w-[90%] md:container mx-auto px-0 md:px-12 flex justify-between items-center h-full relative">
         {/* Logo - Always visible and at the highest z-index */}
         <Link to="/" className="flex items-center gap-3 z-[120] relative">
           <img 

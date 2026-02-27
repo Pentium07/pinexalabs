@@ -54,7 +54,7 @@ body {
 }
 
 .section-padding {
-  @apply py-24 px-6 md:px-12 lg:px-24;
+  @apply py-20 md:py-24 px-0 md:px-12 lg:px-24;
 }
 
 /* Unique mesh gradients */

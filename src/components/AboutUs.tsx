@@ -4,7 +4,7 @@ import { Target, Users, Award, ShieldCheck, Globe, Zap } from 'lucide-react';
 const AboutUs = () => {
   return (
     <section id="about" className="section-padding bg-white overflow-hidden">
-      <div className="container mx-auto px-6 md:px-12">
+      <div className="w-[90%] md:container mx-auto px-0 md:px-12">
         {/* Top Section: Visual Storytelling */}
         <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24 mb-32">
           <motion.div

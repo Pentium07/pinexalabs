@@ -22,7 +22,7 @@ const AboutPage = () => {
           <div className="absolute inset-0 bg-gradient-to-t from-neutral-black to-transparent opacity-80" />
         </div>
 
-        <div className="container mx-auto px-6 md:px-12 relative z-10 text-center max-w-4xl">
+        <div className="w-[90%] md:container mx-auto px-0 md:px-12 relative z-10 text-center max-w-4xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}

@@ -49,7 +49,7 @@ const services = [
 const Services = () => {
   return (
     <section id="services" className="section-padding bg-white relative overflow-hidden">
-      <div className="container mx-auto px-6 md:px-12">
+      <div className="w-[90%] md:container mx-auto px-0 md:px-12">
         <div className="text-center max-w-3xl mx-auto mb-20">
           <motion.span 
             initial={{ opacity: 0, y: 20 }}

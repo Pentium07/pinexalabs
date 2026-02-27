@@ -5,7 +5,7 @@ import logo from '../assets/images/logo.png';
 const Footer = () => {
   return (
     <footer className="bg-neutral-black text-white py-16 border-t border-white/5">
-      <div className="container mx-auto px-6 md:px-12">
+      <div className="w-[90%] md:container mx-auto px-0 md:px-12">
         <div className="flex flex-col lg:flex-row justify-between items-center gap-12 lg:gap-10">
           {/* Brand */}
           <div className="flex flex-col items-center lg:items-start">

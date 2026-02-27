@@ -21,7 +21,7 @@ const PortfolioPage = () => {
           <div className="absolute inset-0 bg-gradient-to-t from-neutral-black to-transparent opacity-90" />
         </div>
 
-        <div className="container mx-auto px-6 md:px-12 relative z-10 max-w-4xl mx-auto">
+        <div className="w-[90%] md:container mx-auto px-0 md:px-12 relative z-10 max-w-4xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}

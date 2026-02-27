@@ -1,10 +1,10 @@
 import { motion } from 'framer-motion';
-import { Mail, Phone, MapPin, MessageCircle, Send, Globe, Zap, ShieldCheck } from 'lucide-react';
+import { Mail, Phone, MapPin, MessageCircle, Send, ShieldCheck } from 'lucide-react';
 
 const Contact = () => {
   return (
     <section id="contact" className="section-padding bg-white relative overflow-hidden">
-      <div className="container mx-auto px-6 md:px-12 relative z-10">
+      <div className="w-[90%] md:container mx-auto px-0 md:px-12 relative z-10">
         <div className="flex flex-col lg:flex-row gap-20">
           <div className="lg:w-1/2">
              <motion.span 
@@ -96,16 +96,7 @@ const Contact = () => {
                       <div className="h-px bg-gray-100 flex-1" />
                    </div>
                    
-                   <div className="grid grid-cols-2 gap-4">
-                      <div className="flex items-center gap-3 bg-gray-50 p-4 rounded-2xl border border-black/5">
-                         <Globe size={16} className="text-primary-green" />
-                         <span className="text-[10px] font-black uppercase tracking-widest">Global Standards</span>
-                      </div>
-                      <div className="flex items-center gap-3 bg-gray-50 p-4 rounded-2xl border border-black/5">
-                         <Zap size={16} className="text-primary-green" />
-                         <span className="text-[10px] font-black uppercase tracking-widest">Swift Delivery</span>
-                      </div>
-                   </div>
+             
                 </form>
              </motion.div>
           </div>
