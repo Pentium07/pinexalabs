@@ -25,10 +25,6 @@ const Navbar = () => {
     }
   }, [isOpen]);
 
-  useEffect(() => {
-    setIsOpen(false);
-  }, [location.pathname]);
-
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'About Us', path: '/about' },
@@ -148,6 +144,7 @@ const Navbar = () => {
                 <motion.div key={link.name} variants={itemVariants}>
                   <Link 
                     to={link.path} 
+                    onClick={() => setIsOpen(false)}
                     className={`text-4xl sm:text-5xl font-black tracking-tighter hover:text-primary-green transition-colors ${location.pathname === link.path ? 'text-primary-green' : 'text-white'}`}
                   >
                     {link.name}
@@ -156,7 +153,11 @@ const Navbar = () => {
               ))}
               
               <motion.div variants={itemVariants} className="mt-8 pt-8 border-t border-white/10 w-full max-w-[200px]">
-                 <Link to="/contact" className="flex items-center justify-center gap-2 text-primary-green font-black uppercase tracking-[0.2em] text-sm group">
+                 <Link 
+                    to="/contact" 
+                    onClick={() => setIsOpen(false)}
+                    className="flex items-center justify-center gap-2 text-primary-green font-black uppercase tracking-[0.2em] text-sm group"
+                  >
                     Let's Talk <ArrowRight size={18} className="group-hover:translate-x-2 transition-transform" />
                  </Link>
               </motion.div>
