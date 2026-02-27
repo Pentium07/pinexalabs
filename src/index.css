@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-green: #2E7D32; /* Deeper richer green */
+  --color-dark-green: #1B5E20;
+  --color-accent-pink: #D81B60;
+  --color-accent-blue: #00838F;
+  --color-accent-yellow: #F9A825;
+  --color-neutral-black: #0A0A0A; /* Deeper black */
+  --color-neutral-dark: #121212;
+  --color-surface: #1E1E1E;
+  --color-off-white: #F4F4F5;
+  --color-white: #FFFFFF;
+}
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  background-color: var(--color-off-white);
+  color: var(--color-neutral-black);
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* More premium glassmorphism */
+.glass-morphism {
+  background: rgba(10, 10, 10, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-morphism-light {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-primary {
+  @apply bg-primary-green text-white px-8 py-4 rounded-full font-bold transition-all duration-300 hover:bg-dark-green hover:shadow-[0_0_20px_rgba(46,125,50,0.4)] hover:-translate-y-1 active:scale-95;
+}
+
+.btn-secondary {
+  @apply bg-neutral-black text-white border border-neutral-800 px-8 py-4 rounded-full font-bold transition-all duration-300 hover:bg-neutral-dark hover:border-neutral-600 hover:-translate-y-1 active:scale-95;
+}
+
+.card-shadow {
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.1);
+}
+
+.section-padding {
+  @apply py-24 px-6 md:px-12 lg:px-24;
+}
+
+/* Unique mesh gradients */
+.bg-mesh-dark {
+  background-color: #0A0A0A;
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(46, 125, 50, 0.15) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(0, 131, 143, 0.1) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(216, 27, 96, 0.1) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, rgba(249, 168, 37, 0.05) 0px, transparent 50%);
+}
+
+.bg-mesh-light {
+  background-color: #F4F4F5;
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(46, 125, 50, 0.08) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(0, 131, 143, 0.05) 0px, transparent 50%);
+}
